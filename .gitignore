@@ -1,0 +1,16 @@
+# Environment / secrets
+.env
+*.env
+
+# Generated conversation history
+chat_history.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# OS
+.DS_Store
